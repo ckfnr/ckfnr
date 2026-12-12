@@ -7,9 +7,7 @@ I'm mainly in education, studying hardware aswell as software. Currently I'm jus
 
 # Languages & Technologies
 - C, C++
-- Python
 - Autodesk Fusion, KiCad
-- Webdesign (HTML, CSS, JS, MySQL, Wordpress)
 
 # Connect with my friends
 [![Cesario Kufner](https://img.shields.io/badge/GitHub-AJ_Holzer-lightgrey?style=flat&logo=github)](https://github.com/AJ-Holzer) <br>
